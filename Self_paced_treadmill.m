@@ -15,10 +15,10 @@ Fz_thres = 100; %Increase this for now (2026 Feb) to deal with treadmill plate i
 hip_exo = 1; %If 0, we are using ankle exo instead. This matters for the "exo_IP"
 
 %Adjust these per participant:
-time = 2400; % Total time of experiment, in seconds
-mass = 81.9; %In kg, including cosmed/exo/etc.
-V_treadmill_target = 1.65; %V_tm_tgt in paper, this sets the initial speed
-steps_wait_time = 15; %How many qualified steps to wait before SPT engages
+time = 370; % Total time of experiment, in seconds
+mass = 68; %In kg, including cosmed/exo/etc.
+V_treadmill_target = 1.25; %V_tm_tgt in paper, this sets the initial speed
+steps_wait_time = 5; %How many qualified steps to wait before SPT engages
 %mass = 67;
 
 send_to_exo = 0; %If flagged, we create also a UDP portal to send the treadmill speed commands to the exo
@@ -41,7 +41,7 @@ num_frames = fps*time;
 num_forces = num_frames*force_per_frame;
 ip = '127.0.0.1:22222';
 if hip_exo
-    exo_ip = "10.18.107.69";
+    exo_ip = "10.19.28.73";
 else
     exo_ip = "127.0.0.1";
 end
